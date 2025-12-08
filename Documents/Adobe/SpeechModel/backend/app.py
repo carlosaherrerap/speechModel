@@ -15,6 +15,8 @@ except ImportError:
     print("✅ Usando faster-whisper (Windows)")
     
 from config import (
+import utils.transport
+import utils.session
     AUDS_DIR,
     AUD_PROD_DIR,
     SPEECHING_DIR,
